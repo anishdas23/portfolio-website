@@ -1,10 +1,8 @@
-import demoImage from "../assets/demo_image1.avif";
-
-export default function ProjectCard({ number, title, subtitle, description, tags, highlights, url }) {
+export default function ProjectCard({ number, title, subtitle, description, tags, highlights, url, image }) {
   return (
     <article className="project-card">
       <div className="project-preview">
-        <img src={demoImage} alt={`${title} project preview`} />
+        <img src={image} alt={`${title} project preview`} />
         <span className="project-number">{number}</span>
       </div>
       <div className="project-details">

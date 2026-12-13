@@ -1,3 +1,6 @@
+import mediRouteImage from "../assets/mediRoute_project_image.jpeg";
+import sportSenseImage from "../assets/SportSense_ project_image.png";
+
 export const profile = {
   name: "Anish Das",
   role: "Full-Stack Java Developer",
@@ -37,6 +40,7 @@ export const projects = [
     description: "A healthcare platform that predicts possible diseases from symptoms, recommends suitable specialists and brings patient appointments into one workflow.",
     tags: ["React.js", "Spring Boot", "MySQL", "Python", "ML"],
     highlights: ["Symptom-based prediction", "Specialist recommendations", "Appointment management"],
+    image: mediRouteImage,
     url: "https://github.com/anishdas23",
   },
   {
@@ -46,6 +50,7 @@ export const projects = [
     description: "A machine learning application that analyzes historical sports data and presents match predictions through a React interface.",
     tags: ["React.js", "Flask", "REST APIs", "Random Forest"],
     highlights: ["7071 records processed", "~85% prediction accuracy", "Flask REST integration"],
+    image: sportSenseImage,
     url: "https://github.com/anishdas23/SportSense",
   },
 ];
